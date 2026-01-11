@@ -1,0 +1,68 @@
+.container {
+  padding-left: 500px;
+  width: 500px;
+  margin: 40px auto;
+  font-family: sans-serif;
+  text-align: center;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: #654343;
+  padding: 20px;
+  
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+input {
+  padding: 10px;
+  border: 1px solid #120000;
+  border-radius: 4px;
+}
+
+button {
+  padding: 10px;
+  background: #28a745;
+  color: rgb(0, 0, 0);
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.contact-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.card {
+  background: rgb(0, 255, 110);
+  border: 1px solid #000000;
+  padding: 15px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 4px rgb(204, 183, 183);
+}
+
+.info {
+  text-align: left;
+}
+
+.info h3 { margin: 0; font-size: 1.1rem; }
+.info p { margin: 5px 0; color: #555; }
+.info small { color: #140e0e; }
+
+.delete-btn {
+  background: #f50606;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border-radius: 50%;
+  font-size: 16px;
+  line-height: 1;
+}
